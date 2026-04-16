@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{font-size: 10px;}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+:root{
+    --police-inter: "Inter", sans-serif;
+    --police-poppins: "Poppins", sans-serif;
+    --blue-color: #7286D3;
+    --black-color: #19192C;
+    --background-icons:#FFF2F28A;
+    --border-icons:#D9D9D9;
+}
+
+.bande-top{display: none;}
+
+section{
+    display: flex;
+    justify-content: center;
+    gap: 3.3rem;
+    margin: 5.1rem 9.5rem 5rem 10.4rem;
+    align-items: center;
+}
+
+section>img{
+    width: 52rem;
+    height: 52.1rem;
+    align-self: flex-start;
+}
+
+h2{
+    font-size: 4rem;
+    font-family: var(--police-poppins);
+    color: var(--black-color);
+}
+
+.connexion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+label{
+    font-size: 2rem;
+    align-self: flex-start;
+    margin-bottom: 10rem;
+}
+
+input{
+    width: 56rem;
+    height: 7.4rem;
+    border-radius: 2rem;
+    padding-left: 6rem;
+    border: 1px solid #8EA7E9;
+    /* background-color: var(--border-icons); */
+    font-family: var(--police-poppins);
+    font-size: 2rem;
+}
+
+.email-input{
+    align-items: center;
+    position: relative;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.email-input img{
+    padding: 1rem;
+    position: absolute;
+    left: 1.5rem;
+    top: 1.5rem;
+}
+
+a{
+    color: #8EA7E9;
+    align-self: flex-end;
+    font-size: 2rem;
+}
+
+button{
+    background-color: var(--blue-color);
+    color: var(--background-icons);
+    font-size: 2rem;
+    font-family: var(--police-poppins);
+    border-radius: 2rem;
+    border: none;
+    padding: 1.7rem 6.5rem 1.7rem 7rem;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+button:hover, .icons img:hover{
+    cursor: pointer;
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 1rem var(--blue-color);
+    color: var(--blue-color);
+    background-color: var(--background-icons);
+}
+
+.line{
+    border: 1px solid #9E9E9F;
+    width: 21.6rem;
+    height: 0;
+}
+
+.ou-avec{
+    display: flex;
+    gap: 2.1rem;
+    align-items: center;
+}
+
+.ou-avec p{
+    font-size: 2rem;
+    font-family: var(--police-poppins);
+    color: var(--black-color);
+}
+
+.icons{
+    display: flex;
+    gap: 9.5rem;
+}
+
+.icons img{
+    border: 1px solid var(--border-icons);
+    background-color: var(--background-icons);
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.Adresse{display: none;}
+
+@media screen and (max-width: 43rem){
+    .bande-top{display: block; height: 4.7rem; width: 100%; background-color: var(--blue-color);}
+    
+    .bande-top:hover{background-color: var(--border-icons);}
+
+    h2{
+        font-family: var(--police-inter);
+        font-size: 3.2rem;
+    }
+    section{align-items: center; margin: 0;}
+    section>img{display: none;}
+
+    .email{display: none;}
+    .Adresse{display: block;}
+    label{font-size: 1.4rem; margin: 0;}
+
+    .email-input img{display: none;}
+
+    input{
+        height: 5rem;
+        width: 37rem;
+        padding-left: 2rem;     
+        border-radius: 1.5rem; 
+        margin-top: 2rem;  
+    }
+
+    .input2{margin-top: 5rem;}
+
+    button{
+        height: 5rem;
+        width: 20rem;
+        font-size: 1.4rem;
+        padding: 0;
+        align-self: center;
+    }
+    a{font-size: 1.4rem; align-self: flex-end; margin-top: 6rem;}
+
+    .icons img{width: 5rem; height: 5rem; padding: 1rem;}
+
+    .icons{margin-bottom: 13rem;}
+
+    .email-input{
+        align-self: flex-start;
+        width: 1rem;
+        height: 2rem;
+    }
+
+    .connexion{margin-left: 2rem; align-self: flex-start; margin-top: 10rem;margin-bottom: 0rem;}
+
+    .container{align-self: flex-start; width: 37rem; gap: 4rem;height: 40rem; align-items: flex-start;}
+
+    .ou-avec{display: none;}
+}
